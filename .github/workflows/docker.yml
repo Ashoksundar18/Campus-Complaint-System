@@ -26,3 +26,4 @@ jobs:
           context: .
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/campus-complaint-system:latest
+
