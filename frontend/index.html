@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Complaint System</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Complaint Management</h1>
+        <p>Report and track your campus complaints</p>
+    </header>
+
+    <div class="container">
+
+        <section class="form-section">
+
+            <h2>Register Complaint</h2>
+
+            <form id="complaintForm">
+
+                <input type="text" id="student_name"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="roll_number"
+                    placeholder="Roll Number" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Classroom">Classroom</option>
+                    <option value="Wi-Fi">Wi-Fi</option>
+                    <option value="Laboratory">Laboratory</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <textarea id="description"
+                    placeholder="Describe your complaint"
+                    required></textarea>
+
+                <button type="submit">Submit Complaint</button>
+
+            </form>
+
+        </section>
+
+        <section class="dashboard">
+
+            <h2>Complaint Dashboard</h2>
+
+            <div class="stats">
+
+                <div class="card">
+                    <h3>Total</h3>
+                    <p id="total">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Pending</h3>
+                    <p id="pending">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Resolved</h3>
+                    <p id="resolved">0</p>
+                </div>
+
+            </div>
+
+            <h2>All Complaints</h2>
+
+            <div id="complaintList"></div>
+
+        </section>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
