@@ -38,3 +38,4 @@ def init_db():
     conn.close()
 
     print("Database initialized successfully!")
+    #code
