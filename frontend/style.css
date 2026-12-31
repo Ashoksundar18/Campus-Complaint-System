@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 * {
@@ -9,8 +8,8 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #f3f5fc;
-    color: #26324b;
+    background: #121212;
+    color: #f1f5f9;
 }
 
 header {
@@ -39,15 +38,16 @@ header p {
 
 .form-section,
 .dashboard {
-    background: white;
+    background: #1e1e1e;
     padding: 30px;
     margin-bottom: 25px;
     border-radius: 16px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333333;
 }
 
 h2 {
-    color: #4338ca;
+    color: #a5b4fc;
     margin-bottom: 22px;
     font-size: 22px;
 }
@@ -58,20 +58,31 @@ textarea {
     width: 100%;
     padding: 14px;
     margin-bottom: 16px;
-    border: 1px solid #dce1ed;
+    border: 1px solid #444444;
     border-radius: 9px;
     font-family: inherit;
     font-size: 14px;
-    background: #fafbff;
+    background: #2a2a2a;
+    color: white;
     outline: none;
     transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9ca3af;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-    border-color: #6366f1;
-    box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+select option {
+    background: #2a2a2a;
+    color: white;
 }
 
 textarea {
@@ -93,7 +104,7 @@ button {
 
 button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(79,70,229,0.25);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.25);
 }
 
 .stats {
@@ -107,35 +118,35 @@ button:hover {
     padding: 25px;
     border-radius: 13px;
     text-align: center;
-    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    background: linear-gradient(135deg, #252b50, #303b70);
     border-bottom: 4px solid #6366f1;
 }
 
 .card:nth-child(2) {
-    background: linear-gradient(135deg, #fff7ed, #ffedd5);
+    background: linear-gradient(135deg, #422d20, #593b25);
     border-bottom-color: #f59e0b;
 }
 
 .card:nth-child(3) {
-    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    background: linear-gradient(135deg, #153b30, #1d5140);
     border-bottom-color: #10b981;
 }
 
 .card h3 {
     font-size: 15px;
-    color: #475569;
+    color: #e2e8f0;
 }
 
 .card p {
     font-size: 32px;
     font-weight: 800;
     margin-top: 10px;
-    color: #312e81;
+    color: #ffffff;
 }
 
 .complaint {
-    background: #fafbff;
-    border: 1px solid #e2e8f0;
+    background: #2a2a2a;
+    border: 1px solid #404040;
     border-left: 5px solid #6366f1;
     padding: 22px;
     margin-bottom: 18px;
@@ -145,23 +156,23 @@ button:hover {
 
 .complaint:hover {
     transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .complaint h3 {
-    color: #4338ca;
+    color: #a5b4fc;
     margin-bottom: 12px;
 }
 
 .complaint p {
     margin-bottom: 9px;
     font-size: 14px;
-    color: #475569;
+    color: #d1d5db;
 }
 
 .status {
     font-weight: 700;
-    color: #059669 !important;
+    color: #34d399 !important;
 }
 
 .complaint button {
@@ -173,7 +184,7 @@ button:hover {
     background: #ef4444;
 }
 
-@media(max-width: 600px) {
+@media (max-width: 600px) {
     .stats {
         flex-direction: column;
     }
